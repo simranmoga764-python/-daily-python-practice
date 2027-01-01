@@ -1,8 +1,9 @@
-#now we prepare function topic 2 with parameter and return type()
-def welcome(name, message):
-    return("hey buddy" +" "+ message +" "+ "welcome in new year" + name)
+#now we prepare function topic 2 with parameter and return type() with deafault value
+def welcome(name="students", message="HOW ARE U?"):
+    return("HELLO"+" "+name+" "+message)
 
 
 
 
-print(welcome("simran","HOW ARE U?"))
+
+print(welcome("students","HOW ARE U?"))
