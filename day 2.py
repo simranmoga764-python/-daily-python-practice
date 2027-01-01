@@ -1,7 +1,8 @@
-#now we prepare function topic with *args
-def welcome(*name):
-    for i in name:
-        print(i)
+#now we prepare function topic with *kwargs
+def welcome(**name):
+    for key,value in name.items():
+        print(key,":",value)
+
     
 
     
@@ -11,4 +12,4 @@ def welcome(*name):
 
 
 
-welcome("simran","aman","ravneet")
+welcome(s="simran",p="ravneet",k="aman")
