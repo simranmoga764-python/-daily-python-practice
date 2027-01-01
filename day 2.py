@@ -1,7 +1,8 @@
-#now we prepare function topic 2 with parammeter local variables
-def welcome():
-    name="simran"
-    print("name:",name)
+#now we prepare function topic with *args
+def welcome(*name):
+    for i in name:
+        print(i)
+    
 
     
    
@@ -10,4 +11,4 @@ def welcome():
 
 
 
-welcome()
+welcome("simran","aman","ravneet")
