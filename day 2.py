@@ -1,9 +1,8 @@
-#now we prepare function topic
-def welcome():
-    print("hey buddy")
-    print("welcome in new year")
+#now we prepare function topic 2 with parameter
+def welcome(name, message):
+    print("hey buddy",message)
+    print("welcome in new year",name)
 
 
 
-welcome()
-welcome()
+welcome("simran","HOW ARE U?")
