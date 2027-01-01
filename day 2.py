@@ -1,7 +1,6 @@
-#now we prepare function topic with *kwargs
-def welcome(**name):
-    for key,value in name.items():
-        print(key,":",value)
+#now we prepare function topic with lambda
+welcome=lambda name,age:"name:"+name+"age:"+str(age)
+print(welcome("simran",22))
 
     
 
@@ -12,4 +11,4 @@ def welcome(**name):
 
 
 
-welcome(s="simran",p="ravneet",k="aman")
+welcome("simran",22)
