@@ -1,4 +1,4 @@
-#now we prepare function topic 2 with parameter and return type()with keyword arguments
+#now we prepare function topic 2 with parammeter with positional argument
 def welcome(name, message):
     print(name)
     print(message)
@@ -8,4 +8,4 @@ def welcome(name, message):
 
 
 
-welcome(name="simran",message="hey beautiful")
+welcome("hey beautiful","simran")
