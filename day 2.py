@@ -1,8 +1,8 @@
-#now we prepare function topic 2 with parameter
+#now we prepare function topic 2 with parameter and return type()
 def welcome(name, message):
-    print("hey buddy",message)
-    print("welcome in new year",name)
+    return("hey buddy" +" "+ message +" "+ "welcome in new year" + name)
 
 
 
-welcome("simran","HOW ARE U?")
+
+print(welcome("simran","HOW ARE U?"))
